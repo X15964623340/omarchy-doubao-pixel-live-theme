@@ -1,16 +1,18 @@
-# Doubao Pixel — an Omarchy theme rendered in Blender
+# Doubao Pixel Live — a moving Omarchy theme rendered in Blender
 
 A dark Omarchy theme built around a voxel portrait of Doubao's mascot, lit and
 rendered in Blender 5.3 (EEVEE). Ships three 4K wallpapers and a **10-second
 seamless live background loop** for Omarchy 4.6's "themes that move".
+
+The live-loop edition of the earlier [Doubao Pixel](https://github.com/X15964623340/omarchy-doubao-pixel-theme) palette theme: same mascot idea, now a rendered scene instead of flat art.
 
 ![preview](preview.png)
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/X15964623340/omarchy-doubao-pixel-theme
-omarchy theme set "Doubao Pixel"
+omarchy theme install https://github.com/X15964623340/omarchy-doubao-pixel-live-theme
+omarchy theme set "Doubao Pixel Live"
 ```
 
 The live background plays when animations are on; on battery Omarchy falls back
@@ -78,15 +80,15 @@ for the clip).
 
 ## 中文说明
 
-一套用 Blender 渲染的 Omarchy 4.6 暗色主题：豆包形象的体素化像素版，配蓝色
+一套用 Blender 渲染的 Omarchy 4.6 动态暗色主题（Doubao Pixel Live）：豆包形象的体素化像素版，配蓝色
 光晕盘与两道倾斜的轨道光环；三张 4K 静帧 + 一段 10 秒无缝循环背景（帧率
 24fps，240 帧同相位，首尾完全接得上）。
 
 安装：
 
 ```bash
-omarchy theme install https://github.com/X15964623340/omarchy-doubao-pixel-theme
-omarchy theme set "Doubao Pixel"
+omarchy theme install https://github.com/X15964623340/omarchy-doubao-pixel-live-theme
+omarchy theme set "Doubao Pixel Live"
 ```
 
 想改画面就动 `blender/scene.py` 顶部的 `COLORS`、`W/H/S` 和灯光相机，重跑脚本
