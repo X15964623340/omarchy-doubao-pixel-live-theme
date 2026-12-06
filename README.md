@@ -6,6 +6,10 @@ seamless live background loop** for Omarchy 4.6's "themes that move".
 
 The live-loop edition of the earlier [Doubao Pixel](https://github.com/X15964623340/omarchy-doubao-pixel-theme) palette theme: same mascot idea, now a rendered scene instead of flat art.
 
+![the loop](preview.gif)
+
+*The background loop, 10 seconds on repeat — framed the way the desktop shows it below.*
+
 ![preview](preview.png)
 
 ## Install
